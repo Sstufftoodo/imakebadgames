@@ -21,7 +21,7 @@
         @foreach($processedMenus as $menu)
             @if($menu->hierarchicalItems && $menu->hierarchicalItems->isNotEmpty())
                 @foreach($menu->hierarchicalItems as $menuItem)
-                    @include($menuItemComponent, ['item' => $menuItem, 'optimized' => true])
+                    @include($menuItemComponent, ['item' => $menuItem, 'optimized' => true, 'location' => $location])
                 @endforeach
             @endif
         @endforeach
